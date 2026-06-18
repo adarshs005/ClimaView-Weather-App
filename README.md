@@ -1,16 +1,82 @@
-# React + Vite
+# 🌤️ ClimaView - Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ClimaView is a React-based weather application that provides weather information with a clean and responsive user interface.
 
-Currently, two official plugins are available:
+The application allows users to search for cities and view temperature, humidity, and weather conditions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🔍 Search weather by city name
+- 🌡️ Display current temperature
+- 💧 Show humidity information
+- 🌤️ Weather condition display
+- 🌅 Dynamic weather images
+- 📱 Responsive user interface
+- ⚡ Fast performance using React + Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- Material UI
+- CSS
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```
+src/
+│
+├── SearchBox.jsx
+├── infoBox.jsx
+├── WeatherApp.jsx
+├── App.jsx
+├── main.jsx
+└── CSS Files
+```
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/ClimaView-Weather-App.git
+```
+
+Go to project folder:
+
+```bash
+cd ClimaView-Weather-App
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the application:
+
+```bash
+npm run dev
+```
+
+## 📸 Screenshots
+
+(Add your project screenshot here)
+
+## 🔮 Future Improvements
+
+- Real-time weather API integration
+- 5-day weather forecast
+- Dark mode
+- Current location weather
+- Weather animations
+
+## 👨‍💻 Author
+
+Adarsh Singh
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
