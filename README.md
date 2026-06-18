@@ -1,20 +1,20 @@
 # 🌤️ ClimaView - Weather App
 
-ClimaView is a React-based weather application that provides weather information with a clean and responsive user interface.
+ClimaView is a simple weather application built using React.js and Material UI.
 
-The application allows users to search for cities and view temperature, humidity, and weather conditions.
+This project allows users to search weather information and displays weather details in a clean card-based interface.
 
 ## 🚀 Features
 
 - 🔍 Search weather by city name
-- 🌡️ Display current temperature
+- 🌡️ Display temperature details
 - 💧 Show humidity information
-- 🌤️ Weather condition display
-- 🌅 Dynamic weather images
-- 📱 Responsive user interface
-- ⚡ Fast performance using React + Vite
+- 🌤️ Display weather condition
+- 📊 Show minimum and maximum temperature
+- 🌡️ Display feels like temperature
+- 🎨 Clean UI using Material UI components
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
 - React.js
 - JavaScript
@@ -22,31 +22,34 @@ The application allows users to search for cities and view temperature, humidity
 - CSS
 - Vite
 
-## 📂 Project Structure
+## 📂 Components
 
 ```
 src/
 │
+├── WeatherApp.jsx
 ├── SearchBox.jsx
 ├── infoBox.jsx
-├── WeatherApp.jsx
 ├── App.jsx
 ├── main.jsx
-└── CSS Files
+│
+├── WeatherApp.css
+├── SearchBox.css
+└── infoBox.css
 ```
 
-## ⚙️ Installation & Setup
+## ⚙️ How to Run Project
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/ClimaView-Weather-App.git
+git clone your-repository-link
 ```
 
 Go to project folder:
 
 ```bash
-cd ClimaView-Weather-App
+cd mini-project-react
 ```
 
 Install dependencies:
@@ -55,28 +58,16 @@ Install dependencies:
 npm install
 ```
 
-Run the application:
+Start the project:
 
 ```bash
 npm run dev
 ```
 
-## 📸 Screenshots
+## 📸 Project Preview
 
-(Add your project screenshot here)
-
-## 🔮 Future Improvements
-
-- Real-time weather API integration
-- 5-day weather forecast
-- Dark mode
-- Current location weather
-- Weather animations
+Weather search interface with weather information card displaying city, temperature, humidity, and weather details.
 
 ## 👨‍💻 Author
 
 Adarsh Singh
-
-## ⭐ Support
-
-If you like this project, consider giving it a ⭐ on GitHub.
