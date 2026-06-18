@@ -1,18 +1,24 @@
 # 🌤️ ClimaView - Weather App
 
-ClimaView is a simple weather application built using React.js and Material UI.
+ClimaView is a simple and responsive weather application built using **React.js** and **Material UI**.
 
-This project allows users to search weather information and displays weather details in a clean card-based interface.
+This application allows users to search weather information and displays temperature, humidity, weather condition, and other details in a clean card-based interface.
+
+## 🌐 Live Demo
+
+🚀 [ClimaView Weather App](https://clima-view-weather-app.vercel.app)
 
 ## 🚀 Features
 
 - 🔍 Search weather by city name
-- 🌡️ Display temperature details
-- 💧 Show humidity information
-- 🌤️ Display weather condition
-- 📊 Show minimum and maximum temperature
-- 🌡️ Display feels like temperature
-- 🎨 Clean UI using Material UI components
+- 🌡️ Display current temperature
+- 🌡️ Show feels like temperature
+- 💧 Display humidity information
+- 🌤️ Show weather condition
+- 📉 Display minimum temperature
+- 📈 Display maximum temperature
+- 🎨 Modern UI using Material UI components
+- 📱 Responsive design
 
 ## 🛠️ Technologies Used
 
@@ -22,52 +28,4 @@ This project allows users to search weather information and displays weather det
 - CSS
 - Vite
 
-## 📂 Components
-
-```
-src/
-│
-├── WeatherApp.jsx
-├── SearchBox.jsx
-├── infoBox.jsx
-├── App.jsx
-├── main.jsx
-│
-├── WeatherApp.css
-├── SearchBox.css
-└── infoBox.css
-```
-
-## ⚙️ How to Run Project
-
-Clone the repository:
-
-```bash
-git clone your-repository-link
-```
-
-Go to project folder:
-
-```bash
-cd mini-project-react
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the project:
-
-```bash
-npm run dev
-```
-
-## 📸 Project Preview
-
-Weather search interface with weather information card displaying city, temperature, humidity, and weather details.
-
-## 👨‍💻 Author
-
-Adarsh Singh
+## 📂 Project Structure
